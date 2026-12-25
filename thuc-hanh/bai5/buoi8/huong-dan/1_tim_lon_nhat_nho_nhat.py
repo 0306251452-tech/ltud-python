@@ -1,5 +1,5 @@
-n = int(input())
-x = int(input())
+n = int(input("nhập"))
+x = int(input("nhập"))
 lon_nhat = nho_nhat = x
 for i in range(n - 1):
     x = int(input())
